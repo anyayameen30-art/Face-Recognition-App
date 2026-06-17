@@ -13,6 +13,7 @@ A web application that uses a machine learning model to detect faces in uploaded
 
 ## Project Structure
 
+```
 main.py            # Application entry point
 views.py           # Route handlers and ML model logic
 templates/
@@ -23,6 +24,7 @@ requirements.txt   # Python dependencies
 Procfile           # Gunicorn deployment config
 Aptfile            # System-level dependencies
 README.md          # This file
+```
 
 ## Installation
 
